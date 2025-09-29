@@ -1,0 +1,143 @@
+/* Container */
+.tt-container {
+  width: 100%;
+  padding: 2rem 1rem;
+  font-family: sans-serif;
+}
+
+/* Header */
+.tt-header {
+  background: linear-gradient(90deg, #4f46e5, #8b5cf6, #ec4899);
+  padding: 2rem;
+  border-radius: 1rem;
+  text-align: center;
+  color: white;
+  margin-bottom: 1.5rem;
+}
+
+.tt-header h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.tt-header p {
+  opacity: 0.8;
+  margin: 0;
+}
+
+/* Search */
+.tt-search {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.tt-search input {
+  width: 100%;
+  max-width: 400px;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid #374151;
+  background: #111827;
+  color: #f9fafb;
+  font-size: 0.9rem;
+}
+
+.tt-search input:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 2px rgba(99,102,241,0.3);
+}
+
+/* Table wrapper */
+.tt-table-wrapper {
+  overflow-x: auto;
+  border: 1px solid #374151;
+  border-radius: 1rem;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Table */
+.tt-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.tt-table th, .tt-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+}
+
+.tt-table th {
+  background: #1f2937;
+  color: #d1d5db;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.tt-row-even {
+  background: rgba(17,24,39,0.5);
+}
+
+.tt-row-odd {
+  background: rgba(17,24,39,0.3);
+}
+
+.tt-table tr:hover {
+  background: #1f2937;
+  transition: 0.2s;
+}
+
+.tt-bold {
+  font-weight: 600;
+}
+
+.tt-right {
+  text-align: right;
+}
+
+.tt-center {
+  text-align: center;
+}
+
+/* Badge */
+.tt-badge {
+  display: inline-block;
+  background: #4f46e5;
+  color: white;
+  font-size: 0.7rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 9999px;
+}
+
+/* Positive / Negative */
+.tt-green {
+  color: #22c55e;
+  font-weight: 600;
+}
+
+.tt-red {
+  color: #ef4444;
+  font-weight: 600;
+}
+
+/* Loading & error */
+.tt-loading, .tt-error {
+  padding: 3rem 0;
+  text-align: center;
+  font-size: 1.2rem;
+  color: #9ca3af;
+}
+
+.tt-error {
+  color: #f87171;
+}
+
+/* No data row */
+.tt-no-data {
+  padding: 2rem 0;
+  text-align: center;
+  color: #9ca3af;
+}
